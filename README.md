@@ -35,9 +35,9 @@
 | Project | Category | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
 | **BadanIbex Platform** | Full-Stack Platform | React, TypeScript, Laravel, MySQL | [Live](https://preview.badanibex.com/vetra/) |
-| **Project 2 Hr Payroll** | Business / Purchasing System | Laravel, MySQL, Tailwind | [View](https://preview.badanibex.com/hr-payroll/) |
-| **Project 3 Sales Training Platform** | E-Commerce / UI | React, TypeScript, Tailwind | [View](https://preview.badanibex.com/sales/) |
-| **Project 4 BriefLens** | Tool / Utility | OpenAI, Laravel 12 API, SwiftUI, Vision OCR | [View](https://preview.badanibex.com/simulator/) |
+| **Hr Payroll** | Business / Purchasing System | Laravel, MySQL, Tailwind | [View](https://preview.badanibex.com/hr-payroll/) |
+| **Sales Training Platform** | E-Commerce / UI | React, TypeScript, Tailwind | [View](https://preview.badanibex.com/sales/) |
+| **BriefLens** | Tool / Utility | OpenAI, Laravel 12 API, SwiftUI, Vision OCR | [View](https://preview.badanibex.com/simulator/) |
 
 ---
 
