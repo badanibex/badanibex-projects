@@ -1,6 +1,6 @@
 <div align="center">
 
-# BadanIbex — Project Showcase
+# BadanIbex - Project Showcase
 
 **A curated directory of 60+ full-stack web applications, business systems, and digital tools.**
 
