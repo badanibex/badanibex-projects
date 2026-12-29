@@ -47,7 +47,7 @@
 * **E-Commerce & Interactive UI** — Custom product cards, bilingual interfaces, and responsive storefronts.
 * **Developer Tools & Utilities** — Practical scripts, templates, and experimental builds.
 
-👉 **Explore the full collection on [badanibex.com/catalog](https://badanibex.com/catalog)**
+👉 **Explore the full collection on [badanibex.com](https://badanibex.com/catalog)**
 
 ---
 
