@@ -47,7 +47,7 @@
 * **E-Commerce & Interactive UI** — Custom product cards, bilingual interfaces, and responsive storefronts.
 * **Developer Tools & Utilities** — Practical scripts, templates, and experimental builds.
 
-👉 **Explore the full collection on [badanibex.com](https://badanibex.com/catalog)**
+👉 **Explore the full collection on [badanibex.com/catalog](https://badanibex.com/catalog)**
 
 ---
 
@@ -55,4 +55,4 @@
 
 * **Website:** [https://badanibex.com](https://badanibex.com)
 * **Location:** Saudi Arabia
-* **Email:** [badanibex@gmail.com](mailto:badanibex@gmail.com)
+* **Email:** [contact@badanibexcom](mailto:badanibex@gmail.com)
