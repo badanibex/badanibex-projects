@@ -34,10 +34,10 @@
 
 | Project | Category | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
-| **BadanIbex Platform** | Full-Stack Platform | React, TypeScript, Laravel, MySQL | [Live](https://badanibex.com) |
-| **Project 2 Name** | Business / Purchasing System | Laravel, MySQL, Tailwind | [View](https://badanibex.com) |
-| **Project 3 Name** | E-Commerce / UI | React, TypeScript, Tailwind | [View](https://badanibex.com) |
-| **Project 4 Name** | Tool / Utility | TypeScript, React | [View](https://badanibex.com) |
+| **BadanIbex Platform** | Full-Stack Platform | React, TypeScript, Laravel, MySQL | [Live](https://preview.badanibex.com/vetra/) |
+| **Project 2 Hr Payroll** | Business / Purchasing System | Laravel, MySQL, Tailwind | [View](https://preview.badanibex.com/hr-payroll/) |
+| **Project 3 Sales Training Platform** | E-Commerce / UI | React, TypeScript, Tailwind | [View](https://preview.badanibex.com/sales/) |
+| **Project 4 BriefLens** | Tool / Utility | TypeScript, React | [View](https://preview.badanibex.com/simulator/) |
 
 ---
 
@@ -47,7 +47,7 @@
 * **E-Commerce & Interactive UI** — Custom product cards, bilingual interfaces, and responsive storefronts.
 * **Developer Tools & Utilities** — Practical scripts, templates, and experimental builds.
 
-👉 **Explore the full collection on [badanibex.com](https://badanibex.com)**
+👉 **Explore the full collection on [badanibex.com](https://badanibex.com/catalog)**
 
 ---
 
