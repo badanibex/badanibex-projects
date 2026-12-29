@@ -5,7 +5,7 @@
 **A curated directory of 60+ full-stack web applications, business systems, and digital tools.**
 
 [![Live Platform](https://img.shields.io/badge/Live_Platform-badanibex.com-D4AF37?style=for-the-badge&logo=googlechrome&logoColor=white)](https://badanibex.com/)
-[![Contact](https://img.shields.io/badge/Contact-badanibex%40gmail.com-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@badanibex.com)
+[![Contact](https://img.shields.io/badge/Contact-contact.badanibex%40.com-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@badanibex.com)
 
 </div>
 
